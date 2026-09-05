@@ -420,7 +420,14 @@ footer{
     }
 }
 
-.progress-bar{
+.progress-bar-html{
+    background:var(--primary-color);
+    border-radius: 10px;
+    height: 100%;
+    width: 70%;
+}
+
+.progress-bar-css{
     background:var(--primary-color);
     border-radius: 10px;
     height: 100%;
@@ -435,7 +442,7 @@ footer{
     }
 
 .progress-bar-py{
-        width: 75%;
+        width: 65%;
         height: 100%;
         background-color: var(--primary-color);
         border-radius: 10px;
@@ -448,7 +455,21 @@ footer{
         border-radius: 10px;
     }
 
+.progress-bar-github{
+        width: 30%;
+        height: 100%;
+        background-color: var(--primary-color);
+        border-radius: 10px;
+    }
+
 .progress-bar-sql{
+        width: 40%;
+        height: 100%;
+        background-color: var(--primary-color);
+        border-radius: 10px;
+    }
+
+.progress-bar-react{
         width: 25%;
         height: 100%;
         background-color: var(--primary-color);
